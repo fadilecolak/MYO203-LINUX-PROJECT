@@ -1,0 +1,10 @@
+LXQt
+NAME   FSTYPE UUID                                  SIZE MOUNTPOINTS
+sda                                                16,1G 
+├─sda1 vfat   12A8-23BB                             500M /boot/efi
+├─sda2 ext2   9abee0f6-10fc-43b1-b86a-5bbbe42c1018    1G /boot
+├─sda3 ext4   e1254371-a9be-481f-8ef3-2652ce60c690 10,5G /
+└─sda4 swap   b6c0cb90-eea6-4b75-8bc2-05e82d498d09    4G [SWAP]
+sr0                                                1024M 
+-r--r--r-- 1 root root 33 2026-12-17 23:10:58.283865128 +0300 /etc/machine-id
+ef3c89784e7f41ddbe2aa20f86846cb8
